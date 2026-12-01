@@ -181,5 +181,3 @@ The individual contributions below describe application work, design and user fe
 | **Luo Jiayi** | 13782344 | Participated in early use-case and workflow discussions and contributed feedback during user trials. |
 | **Zhao Yang** | 13792061 | Participated in initial database planning and technical research, as well as early user trials and improvement discussions. |
 | **Xia Weiyi** | 13744585 | Participated in early use-case analysis, basic flow diagrams and discussion of exceptional situations. Contributed feedback during early user trials. |
-
-AI tools were used to assist with problem analysis, coding, translation and English editing.
